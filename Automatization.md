@@ -3,7 +3,7 @@ After installing the script and running the initial download you can just run th
 ```shell
 ./checkGrades.sh
 ```
-A much more pleasant way to get your grades checked automatically is using Cronjobs (for more information see [here](https://de.wikipedia.org/wiki/Cron)). These jobs are running time controlled. So for example you can define your machine to check your grades every hour. To setup simply log in to your local machine and type
+A much more pleasant way to get your grades checked automatically is using Cronjobs (for more information see [here](https://de.wikipedia.org/wiki/Cron)). These jobs are running time controlled. So for example you can define your machine to check your grades every hour. To setup, simply log in to your local machine and type
 ```shell
 crontab -e
 ```
