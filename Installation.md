@@ -1,14 +1,16 @@
 First of all download the script to a folder on your machine (and if you want the MotD file. It looks great, i guarantee ^^).  
 ```shell
-wget https://insertme.de
+wget https://raw.githubusercontent.com/Findus1994/GradesChecker/master/Script/checkGrades.sh https://raw.githubusercontent.com/Findus1994/GradesChecker/master/Script/MotD.txt
 ```
-Now GradesChecker needs three things from you. Your **username** (normally your LDAP), your **password** (don't worry, it's just saved on your loacal machine and isn't used for anything else than the login process for the HIS Online-Portal) and your **accesstoken** from your PushBullet account. To receive an accesstoken from PushBullet, just log in into PushBullet, go to _My Account_ and press the Button _Create Access Token_. You have to insert the information quite at the beginning of the script. For that edit the script with `vi`, `nano` or which editor you prefer and change the information below:
+Now GradesChecker needs four things from you. Your **username** (normally your LDAP), your **password** (don't worry, it's just saved on your loacal machine and isn't used for anything else than the login process for the HIS Online-Portal), your **accesstoken** from your PushBullet account and the **installation path** where you downloaded the script. To receive an accesstoken from PushBullet, just log in into PushBullet, go to _My Account_ and press the Button _Create Access Token_. You have to insert the information quite at the beginning of the script. For that edit the script with `vi`, `nano` or which editor you prefer and change the information below:
 ```shell
 # Edit these information with your credentials and your accesstoken from PushBullet
 username="username"
 password="password"
 accessToken="accesstoken"
+installationPath="${HOME}/CheckGrades/
 ```
+Please be sure to add the last `/` by your installation path. Otherwise the script will produce errors!
 Now make it executable with
 ```shell
 chmod +x ./checkGrades.sh
