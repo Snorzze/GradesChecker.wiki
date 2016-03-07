@@ -21,6 +21,6 @@ A short explanation:
 
 Now just wait till you got a quarter of an hour. You will now see that there is a new file in the directory called checkGrades.log. Show it with `cat` on the terminal and you will see, that the script is working. Wait for it to get finished (After the cleanup) and you can see what the script did.
 
-Know your machine is fully set up for checking your Grades and will notify you if you got a new one.
+Now your machine is fully set up for checking your Grades and will notify you if you got a new one.
 
 If you have any problems with the automation feel free to open an Issue!
