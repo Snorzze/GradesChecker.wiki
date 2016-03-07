@@ -9,3 +9,6 @@ GradesChecker uses the [PushBullet](https://www.pushbullet.com/) service. For th
 
 ### Installation
 See [Installation](Installation)
+
+### Automatization
+See [Automatization](Automatization)
