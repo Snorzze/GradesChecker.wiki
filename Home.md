@@ -9,22 +9,22 @@ GradesChecker uses the [PushBullet](https://www.pushbullet.com/) service. For th
 
 ### Installation
 First of all download the script to a folder on your machine (and if you want the MotD file. It looks great, i guarantee ^^).  
-
-    wget https://insertme.de
-
+```shell
+wget https://insertme.de
+```
 Now GradesChecker needs three things from you. Your **username** (normally your LDAP), your **password** (don't worry, it's just saved on your loacal machine and isn't used for anything else than the login process for the HIS Online-Portal) and your **accesstoken** from your PushBullet account. You have to insert them quite at the beginning of the script. For that edit the script with `vi`, `nano` or which editor you prefer and change the information below:
-
-    # Edit these information with your credentials and your accesstoken from PushBullet
-    username="username"
-    password="password"
-    accessToken="accesstoken"
-
+```shell
+# Edit these information with your credentials and your accesstoken from PushBullet
+username="username"
+password="password"
+accessToken="accesstoken"
+```
 Now make it executable with
-```Shell
+```shell
 chmod +x ./checkGrades.sh
 ```
 and run it with 
-```Shell
+```shell
 ./checkGrades.sh
 ```
 You should get an output like this and receive your first notification on your device:
