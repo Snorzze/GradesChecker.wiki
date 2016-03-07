@@ -8,4 +8,4 @@ The script checks for you if there is a new grade inserted in your transcript of
 GradesChecker uses the [PushBullet](https://www.pushbullet.com/) service. For that you have to create an account at their website and download the App wherever you want to receive the notification. After that you have to create an accesstoken for the script (see Installation). The script doesn't provide a functionality to choose a special device to receive the notification (yet). So please be aware that every device you've registered will receive it!
 
 ### Installation
-See 
+See [Installation](Installation)
