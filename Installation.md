@@ -8,7 +8,7 @@ Now GradesChecker needs four things from you. Your **username** (normally your L
 username="username"
 password="password"
 accessToken="accesstoken"
-installationPath="${HOME}/CheckGrades/
+installationPath="${HOME}/CheckGrades/"
 ```
 Please be sure to add the last `/` by your installation path. Otherwise the script will produce errors!
 Now make it executable with
