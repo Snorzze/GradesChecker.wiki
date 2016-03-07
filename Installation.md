@@ -54,4 +54,4 @@ Congratulation! Your installation is now ready to be used. As you can see if you
   </grades>
 ```
 
-Keep going with [Automation](../Automation)
+Keep going with [Automation](Automation)
