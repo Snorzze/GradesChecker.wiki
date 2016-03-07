@@ -47,5 +47,9 @@ Congratulation! Your installation is now ready to be used. As you can see if you
       <grade>
         2.0
       </grade>
+      <name>
+        Examname
+      </name>
+    </exam>
   </grades>
 ```
