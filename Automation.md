@@ -1,5 +1,5 @@
 ### Automation
-After installing the script and running the initial download you can just run the script manually to compare your grades by insert 
+After installing the script and running the initial download you can just run the script manually to compare your grades by inserting
 ```shell
 ./checkGrades.sh
 ```
