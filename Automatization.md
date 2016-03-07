@@ -1,4 +1,4 @@
-### Automatization
+### Automation
 After installing the script and running the initial download you can just run the script manually bei insert 
 ```shell
 ./checkGrades.sh
@@ -18,3 +18,5 @@ A short explanation:
 `6-22` says we want to check between 6 and 22 o'clock  
 `*` says we want to check every day of month, every month and every day of a week  
 `/home/pi/checkGrades/checkGrades.sh >> /home/pi/checkGrades/checkGrades.log` runs the command and saves the output in a log file. So we can look that everything works fine. Note: It will not display the MotD in the log file which is not bad because we don't need it there ;)
+
+If you have any problems with the automation feel free to open an Issue!
