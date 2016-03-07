@@ -53,3 +53,5 @@ Congratulation! Your installation is now ready to be used. As you can see if you
     </exam>
   </grades>
 ```
+
+Keep going with [Automation](../Automation)
