@@ -19,4 +19,8 @@ A short explanation:
 `*` says we want to check every day of month, every month and every day of a week  
 `/home/pi/checkGrades/checkGrades.sh >> /home/pi/checkGrades/checkGrades.log` runs the command and saves the output in a log file. So we can look that everything works fine. Note: It will not display the MotD in the log file which is not bad because we don't need it there ;)
 
+Now just wait till you got a quarter of an hour. You will now see that there is a new file in the directory called checkGrades.log. Show it with `cat` on the terminal and you will see, that the script is working. Wait for it to get finished (After the cleanup) and you can see what the script did.
+
+Know your machine is fully set up for checking your Grades and will notify you if you got a new one.
+
 If you have any problems with the automation feel free to open an Issue!
