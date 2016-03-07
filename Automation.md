@@ -8,7 +8,7 @@ A much more pleasant way to get your grades checked automatically is using Cronj
 crontab -e
 ```
 to create a new cronjob for your local user.
-Now insert the information you want to. **But please note:** The HIS Online-Portal at the University Heilbronn is shut down over night. For that we will define our machine to check just between 6 and 22 o'clock. Another problem is, that the HIS Online-Portal could be reeeeaaaaly slow! So I recommend to not check your grades more than every five minutes! So for example we will know create a cronjob for checking every 15 minutes:
+Now insert the information you want to. **But please note:** The HIS Online-Portal at the University Heilbronn is shut down over night. For that we will define our machine to check just between 6 and 22 o'clock. Another problem is, that the HIS Online-Portal could be reeeeaaaaly slow! So I recommend to not check your grades more than every five minutes! So for example we will create a cronjob for checking every 15 minutes:
 ```shell
 # m h  dom mon dow   command
 */15 6-22 * * * /home/pi/checkGrades/checkGrades.sh >> /home/pi/checkGrades/checkGrades.log
