@@ -12,3 +12,7 @@ See [Installation](Installation)
 
 ### Automatization
 See [Automatization](Automatization)
+
+### Trouble-Shooting
+ASI-Extract not possible? Please encode all special characters in your password manual with the HEX-Values from http://www.ascii.cl/htmlcodes.htm.
+For Example: password! will be password%21
