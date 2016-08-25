@@ -37,7 +37,7 @@ Extrahieren der Daten in XML-File...[DONE]
 Initialer Download abgeschlossen!
 ```
   
-Congratulation! Your installation is now ready to be used. As you can see if you type in `ls` there is a new XML-file with the actual date. It saves your grades converted in an XML-format. If you want to you can use it for whatever you want ^^ The format looks like the example below:
+Congratulation! Your installation is now ready to be used. As you can see if you type in `ls` there is a new XML-file with the actual date. It saves your grades converted as an XML-format. If you want to you can use it for whatever you want ^^ The format looks like the example below:
 
 ```xml    
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
