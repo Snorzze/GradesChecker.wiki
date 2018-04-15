@@ -1,6 +1,6 @@
 ## Welcome to the GradesChecker wiki!
 
-PLEASE MENTION [THIS](https://github.com/Findus1994/GradesChecker/issues/1) BUG! Grades checker actually works just for the medical informatics master degree course! You can workaround this by changing the links manual but this needs time to understand the code! I'm aware of this bug and will fix it ASAP!
+PLEASE MENTION [THIS](https://github.com/Findus1994/GradesChecker/issues/1) BUG! Grades checker actually works just for the medical informatics master degree course! You can workaround this by changing the links manual but this needs time to understand the code! I'm aware of this bug but can't fix it actual! If you like to contribute a fix, please fork this project!
 
 ### What is GradesChecker?
 GradesChecker is a bash-script and was developed especially for the University Heilbronn. It is possible that it runs with other institutions which runs the HIS Online-Portal **but was never tested**!
