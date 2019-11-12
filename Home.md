@@ -1,3 +1,6 @@
+# **This project is not longer maintained!**
+
+
 ## Welcome to the GradesChecker wiki!
 
 PLEASE MENTION [THIS](https://github.com/Findus1994/GradesChecker/issues/1) BUG! Grades checker actually works just for the medical informatics master degree course! You can workaround this by changing the links manual but this needs time to understand the code! I'm aware of this bug but can't fix it actual! If you like to contribute a fix, please fork this project!
